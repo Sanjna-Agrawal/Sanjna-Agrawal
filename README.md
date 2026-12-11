@@ -1,34 +1,26 @@
 # Hi, I'm Sanjna 👋
 
-### Founder @ [Velocode AI](https://velocode.ai/) | AI Systems Architect
-*Standardizing the benchmark for production-grade AI engineering.*
+**Founder & CEO @ [Velocode AI](https://velocode.ai)** | Engineer, ex-Bank of America, ex-Northrop Grumman
 
----
+## What I'm building
 
-## 🚀 What I'm Building
-I am the founder of **Velocode AI**, an evaluation and mastery platform for the Agentic Era. We bridge the "AI Trust Gap" by providing automated, production-grade audits of AI engineering competency.
+Velocode AI is the trust layer for engineering hiring in the AI era. Resumes and puzzle tests can't tell you who can actually build with AI anymore, and top-of-funnel applicant pools are bigger and noisier than ever. So we replace them: companies send us their open engineering role, we build a role-specific assessment where candidates work on a real task with AI allowed, and we hand back a vetted shortlist.
 
-* **Model Council:** Building a proprietary consensus-driven engine (GPT-4o, Claude 3.7, DeepSeek) to audit architectural intuition.
-* **Production Benchmarks:** Developing challenges that measure Token Efficiency, Latency p95, and Security risks in RAG and Agentic systems.
+Two signals matter: does the candidate catch and fix the model's mistakes, and can they explain their trade-offs and why they're right.
 
+## Before Velocode
 
-## 🛠️ Technical Focus
-- **LLM Orchestration:** LangChain, CrewAI, and Custom Agentic Workflows.
-- **RAG Architecture:** Vector DB optimization, Hybrid Search, and Safety Guardrails.
-- **Evaluation:** Automated benchmarking and Red-Teaming for LLM-native applications.
-- **Backend:** Python, TypeScript, Node.js, and Scalable Cloud Infra.
+- **Bank of America** (2023-2026): Software Engineer, then Site Reliability Engineer. Automation, internal NLP tooling, Splunk observability at scale.
+- **Northrop Grumman** (2022): Automation Security Intern.
+- **Boston University**: B.A. Computer Science, B.A. Economics.
 
-## 📈 Recent Activity
-- 🛠️ Implementing **Pre-and-Post Generation Filtering** for RAG pipelines.
-- 🔬 Researching **Economic Impact Scoring** for AI technical screens.
-- 🏗️ Revamping the [Velocode AI Learn](https://velocode.ai/learn) modules for Senior AI roles.
+## Tech I build with
 
----
+TypeScript, Next.js, React, Python, Node.js, Supabase, PostgreSQL, AWS, E2B sandboxes, Anthropic / OpenAI APIs.
 
-### 📫 Connect with me:
-- **Email:** [sanjnaagrawal00@gmail.com](mailto:sanjnaagrawal00@gmail.com)
-- **LinkedIn:** [Velocode AI Company Page](https://www.linkedin.com/company/velocode-ai/)
-- **Website:** [velocode.ai](https://velocode.ai/)
+## Connect with me
 
----
-*"Moving the industry from Prompt Engineering to AI Systems Architecture."*
+- LinkedIn: [Sanjna Agrawal](https://www.linkedin.com/in/sanjna-agrawal)
+- Website: [velocode.ai](https://velocode.ai)
+
+*"Moving the industry from prompt engineering to proof of work."*
